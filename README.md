@@ -23,3 +23,5 @@ Availability depends on your country/region — check muse.ai first.
 I'm testing permission isolation for AI agents on Bybit: isolated AI sub-account, transfers in/out disabled, capped exposure, and no API key until private-key custody is safe.
 
 If you want to try Bybit's AI sub-account, you can register with my [referral link](https://www.bybitglobal.com/invite?ref=K3M3MZD&medium=referral&utm_campaign=evergreen) or code `K3M3MZD`. Disclosure: I may earn referral rewards or commission if you complete qualifying tasks or trades. Check availability in your region first. Crypto trading is risky, especially leverage; this is not financial advice.
+
+Full notes: [AI Trading Notes: Permission Isolation First](https://github.com/junagent/junagent/blob/main/ai-trading-notes.md)
